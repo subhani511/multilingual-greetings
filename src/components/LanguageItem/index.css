@@ -1,0 +1,10 @@
+.item-image {
+  width: 260px;
+  height: 260px;
+}
+
+.item-container {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
